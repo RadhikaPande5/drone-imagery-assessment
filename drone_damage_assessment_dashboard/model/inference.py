@@ -11,6 +11,11 @@ CHECKPOINT = Path(__file__).parent / "best.pth"
 MEAN = np.array([0.485, 0.456, 0.406], np.float32)
 STD = np.array([0.229, 0.224, 0.225], np.float32)
 
+MODEL_URL = "https://github.com/RadhikaPande5/drone-imagery-assessment/releases/tag/v1.0"
+
+if not CHECKPOINT.exists():
+    torch.hub.download_url_to_file(MODEL_URL, str(CHECKPOINT), progress=False)
+
 
 def checkpoint_status():
     if CHECKPOINT.exists():
