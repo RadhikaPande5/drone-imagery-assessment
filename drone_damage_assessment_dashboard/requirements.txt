@@ -1,0 +1,8 @@
+streamlit>=1.50
+torch
+torchvision
+segmentation-models-pytorch
+Pillow
+numpy
+pandas
+plotly

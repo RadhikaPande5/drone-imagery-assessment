@@ -1,0 +1,10 @@
+data/
+*.pth
+*.zip
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.env
