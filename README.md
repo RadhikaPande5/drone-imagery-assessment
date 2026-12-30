@@ -13,9 +13,25 @@ U-Net with an ImageNet-pretrained ResNet-34 encoder, evaluated on the RescueNet 
 | Background | 0.804 | Vehicle | 0.572 |
 | Water | 0.778 | Road, clear | 0.706 |
 | Building, no damage | 0.578 | Road, blocked | 0.213 |
-| Building, minor damage | 0.450 | Tree | 0.769 |
+| Building, medium damage | 0.450 | Tree | 0.769 |
 | Building, major damage | 0.433 | Pool | 0.423 |
 | Building, total destruction | 0.561 | | |
+
+### Colour key
+
+| Colour | RGB | Class |
+|---|---|---|
+| Black | (0, 0, 0) | Background |
+| Cyan | (61, 230, 250) | Water |
+| Dusty pink | (180, 120, 120) | Building, no damage |
+| Yellow | (235, 255, 7) | Building, medium damage |
+| Orange | (255, 184, 6) | Building, major damage |
+| Red | (255, 0, 0) | Building, total destruction |
+| Magenta | (255, 0, 245) | Vehicle |
+| Grey | (140, 140, 140) | Road, clear |
+| Olive | (160, 150, 20) | Road, blocked |
+| Bright green | (4, 250, 7) | Tree |
+| Dark blue | (0, 101, 140) | Pool |
 
 ### Sample predictions
 
@@ -44,8 +60,8 @@ Left to right: photo, true mask, prediction. These examples were chosen because 
 
 | Model | Training data | Validation mIoU |
 |---|---|---|
-| U-Net from scratch, 256 × 256 | 100 images | 0.18 |
-| U-Net + ResNet-34 | 100 images | 0.45 |
+| U-Net from scratch, 256 × 256 | 100 images | 0.182 |
+| U-Net + ResNet-34 | 100 images | 0.448 |
 | U-Net + ResNet-34 | Full dataset | 0.565 |
 
 The validation sets and settings differ between rows, so treat the comparison as approximate.

@@ -1,6 +1,6 @@
 CLASS_NAMES = [
     "Background / unlabeled", "Water", "Building - no damage",
-    "Building - minor damage", "Building - major damage",
+    "Building - medium damage", "Building - major damage",
     "Building - total destruction", "Vehicle", "Road - clear",
     "Road - blocked", "Tree", "Pool"
 ]
